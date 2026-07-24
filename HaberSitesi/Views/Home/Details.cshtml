@@ -1,0 +1,30 @@
+﻿@model HaberSitesi.Models.Haber
+
+
+@{
+    ViewData["Detay"] = "Yazarlarımız";
+}
+
+<h1>@Model.Baslik</h1>
+<h5>@Model.Icerik</h5>
+<h3>@Model.YayinTarihi</h3>
+
+<a href="~/Home/Index" class="btn btn-primary">Geri Dön</a>
+<h1><a href="~/Home/Sil/@Model.HaberID" class="btn btn-primary" onclick="return SilOnay()">Haber Sil</a></h1>
+
+<script>
+    function SilOnay() {
+       return confirm("Bu Haberi Silmek istediğinizden emin misiniz?");
+    }
+
+
+</script>
+@* <a href="~/Home/Create" class="btn btn-primary">Yeni Haber Ekle</a>
+ *@
+ 
+ 
+
+
+
+
+@* @ViewBag.Baslik *@
